@@ -58,27 +58,18 @@ Practical experience with network infrastructure, traffic control and security c
 
 [Explore my repositories](https://github.com/kilianduoo?tab=repositories)
 
+
 ## GitHub statistics
 
-<div align="center">
-  <a href="https://github.com/kilianduoo">
-    <img width="48%" src="https://github-readme-stats.vercel.app/api?username=kilianduoo&amp;show_icons=true&amp;hide_rank=true&amp;bg_color=0B1220&amp;title_color=93C5FD&amp;text_color=E2E8F0&amp;icon_color=60A5FA&amp;border_color=233B59&amp;cache_seconds=86400" alt="Kilian's GitHub statistics" />
-  </a>
-  <a href="https://github.com/kilianduoo?tab=repositories">
-    <img width="48%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=kilianduoo&amp;layout=compact&amp;langs_count=6&amp;bg_color=0B1220&amp;title_color=93C5FD&amp;text_color=E2E8F0&amp;border_color=233B59&amp;cache_seconds=86400" alt="Most used languages in public repositories" />
-  </a>
-</div>
+<p align="center">
+  <img height="165" src="https://github-stats-extended.vercel.app/api?username=kilianduoo&show_icons=true&bg_color=0B1220&title_color=60A5FA&text_color=FFFFFF&icon_color=60A5FA&hide_border=true" />
+  <img height="165" src="https://github-stats-extended.vercel.app/api/top-langs/?username=kilianduoo&layout=compact&bg_color=0B1220&title_color=60A5FA&text_color=FFFFFF&hide_border=true" />
+</p>
 
 ## Contribution activity
 
-<div align="center">
-  <a href="https://github.com/kilianduoo">
-    <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=kilianduoo&amp;bg_color=0B1220&amp;color=93C5FD&amp;line=60A5FA&amp;point=DBEAFE&amp;area=true&amp;area_color=2563EB&amp;border_color=233B59&amp;radius=8&amp;hide_title=true" alt="GitHub contribution activity over the last 31 days" />
-  </a>
-</div>
+<p align="center">
+  <img width="100%" src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=kilianduoo&bg_color=0B1220&color=93C5FD&line=60A5FA&point=FFFFFF&area=true&hide_border=true" />
+</p>
 
-<div align="center">
-  <sub>HTL Traun · Information Technology · Austria</sub>
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&amp;color=0:0B1220,55:17345B,100:2563EB&amp;height=95&amp;section=footer" alt="" />
-</div>
 
