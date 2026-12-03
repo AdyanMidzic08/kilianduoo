@@ -2,12 +2,10 @@
 
 <div align="center">
 
-
 <img width="100%" src="./header.svg" alt="Kilian | IT Student at HTL Traun" />
 
-
   <a href="https://github.com/kilianduoo">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&amp;weight=500&amp;size=19&amp;duration=3200&amp;pause=1200&amp;color=3B82F6&amp;center=true&amp;vCenter=true&amp;width=650&amp;height=45&amp;lines=Software+Development;Networking+%26+IT+Security;Databases+%26+System+Administration" alt="Software Development, Networking and IT Security, Databases and System Administration" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&amp;weight=500&amp;size=19&amp;duration=3200&amp;pause=1200&amp;color=60A5FA&amp;center=true&amp;vCenter=true&amp;width=650&amp;height=45&amp;lines=Software+Development;Networking+%26+IT+Security;Databases+%26+System+Administration" alt="Software Development, Networking and IT Security, Databases and System Administration" />
   </a>
 
   <p><b>Software Development &nbsp;·&nbsp; Network Security &nbsp;·&nbsp; IT Infrastructure</b></p>
@@ -19,6 +17,8 @@
 I'm Kilian, a fourth-year IT student at **HTL Traun, Austria**, with hands-on experience in software development, relational databases, networking and IT security.
 
 My core programming languages are Java and Python, and I work with SQL-based databases. I also have practical experience with Linux, Windows Server, Active Directory and network configuration. Through technical school projects, I apply these skills to software and infrastructure challenges while continuing to explore different areas of IT.
+
+**Currently learning:** <!-- TODO: e.g. Docker, Spring Boot, ... -->
 
 ## Technical skills
 
@@ -60,18 +60,36 @@ Practical experience with network infrastructure, traffic control and security c
 
 [Explore my repositories](https://github.com/kilianduoo?tab=repositories)
 
-
 ## GitHub statistics
 
+<!-- Cards are generated daily by .github/workflows/update-cards.yml -->
 <p align="center">
-  <img height="165" src="https://github-stats-extended.vercel.app/api?username=kilianduoo&show_icons=true&bg_color=0B1220&title_color=60A5FA&text_color=FFFFFF&icon_color=60A5FA&hide_border=true" />
-  <img height="165" src="https://github-stats-extended.vercel.app/api/top-langs/?username=kilianduoo&layout=compact&bg_color=0B1220&title_color=60A5FA&text_color=FFFFFF&hide_border=true" />
+  <img height="165" src="./profile/stats.svg" alt="GitHub stats" />
+  <img height="165" src="./profile/top-langs.svg" alt="Top languages" />
+</p>
+
+<p align="center">
+  <img height="165" src="https://streak-stats.demolab.com/?user=kilianduoo&background=0B1220&ring=60A5FA&fire=60A5FA&currStroke=FFFFFF&sideNums=FFFFFF&currStreakNum=FFFFFF&sideLabels=93C5FD&currStreakLabel=93C5FD&dates=93C5FD&hide_border=true" alt="GitHub streak" />
 </p>
 
 ## Contribution activity
 
 <p align="center">
-  <img width="100%" src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=kilianduoo&bg_color=0B1220&color=93C5FD&line=60A5FA&point=FFFFFF&area=true&hide_border=true" />
+  <img width="100%" src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=kilianduoo&bg_color=0B1220&color=93C5FD&line=60A5FA&point=FFFFFF&area=true&hide_border=true" alt="Contribution activity graph" />
 </p>
 
+## Connect with me
 
+<!-- TODO: replace with your own email / LinkedIn -->
+<p>
+  <a href="mailto:YOUR_EMAIL">
+    <img src="https://img.shields.io/badge/Email-17345B?style=flat-square&amp;logo=gmail&amp;logoColor=white" alt="Email" />
+  </a>
+  <a href="https://www.linkedin.com/in/YOUR_PROFILE">
+    <img src="https://img.shields.io/badge/LinkedIn-17345B?style=flat-square&amp;logo=linkedin&amp;logoColor=white" alt="LinkedIn" />
+  </a>
+</p>
+
+<p align="center">
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&amp;color=0:0B1220,100:3B82F6&amp;height=120&amp;section=footer" alt="Footer" />
+</p>
