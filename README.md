@@ -2,7 +2,9 @@
 
 <div align="center">
 
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&amp;color=0:0B1220,55:17345B,100:2563EB&amp;height=220&amp;section=header&amp;text=Kilian&amp;fontSize=58&amp;fontColor=FFFFFF&amp;fontAlignY=38&amp;desc=IT%20Student%20%7C%20HTL%20Traun&amp;descSize=18&amp;descAlignY=60" alt="Kilian — IT Student at HTL Traun" />
+
+<img width="100%" src="./header.svg" alt="Kilian | IT Student at HTL Traun" />
+
 
   <a href="https://github.com/kilianduoo">
     <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&amp;weight=500&amp;size=19&amp;duration=3200&amp;pause=1200&amp;color=3B82F6&amp;center=true&amp;vCenter=true&amp;width=650&amp;height=45&amp;lines=Software+Development;Networking+%26+IT+Security;Databases+%26+System+Administration" alt="Software Development, Networking and IT Security, Databases and System Administration" />
